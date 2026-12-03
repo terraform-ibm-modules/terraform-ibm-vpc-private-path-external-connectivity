@@ -674,7 +674,7 @@
               "name": "deploy-arch-secrets-manager-private-cert",
               "description": "Configures secrets manager instance, private certificate engine and ALB listener certificate. Client certificate will not get created and will have to be created manually.",
               "id": "422283a7-9cb2-4149-8093-a36a799e1d27-global",
-              "version": "v1.11.2",
+              "version": "v1.12.19",
               "flavors": [
                 "fully-configurable"
               ],
